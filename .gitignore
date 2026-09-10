@@ -1,0 +1,22 @@
+# Credenciales y configuración sensible
+backend/db.php
+
+# Dependencias
+frontend/node_modules/
+
+# Build de producción
+frontend/dist/
+
+# Cachés
+.vite/
+
+# Variables de entorno
+.env
+.env.local
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
